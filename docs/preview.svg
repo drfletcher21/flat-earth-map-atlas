@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="900" height="520" fill="#04101f"/>
+<g fill="#fff"><circle cx="120" cy="70" r="2"/><circle cx="260" cy="45" r="1.6"/><circle cx="700" cy="60" r="2"/><circle cx="810" cy="110" r="1.6"/><circle cx="560" cy="40" r="1.4"/></g>
+<ellipse cx="450" cy="285" rx="330" ry="150" fill="#14507e"/>
+<ellipse cx="450" cy="272" rx="330" ry="150" fill="#1d6fa8"/>
+<path d="M210 250 Q330 170 450 235 T700 240 Q620 340 450 330 T210 250" fill="#3f9e63" opacity="0.9"/>
+<ellipse cx="450" cy="272" rx="330" ry="150" fill="none" stroke="#dff4ff" stroke-width="10" opacity="0.85"/>
+<path d="M120 272 A330 210 0 0 1 780 272" fill="none" stroke="#8fd0ff" stroke-width="2" opacity="0.7"/>
+<circle cx="620" cy="150" r="26" fill="#ffd479"/><circle cx="250" cy="130" r="16" fill="#e8eef5"/>
+<g fill="#eaf6ff" font-family="Georgia,serif"><text x="450" y="70" font-size="34" text-anchor="middle">Flat Earth Map Atlas</text><text x="450" y="480" font-size="18" text-anchor="middle" fill="#9fd8ff">15 sourced models · Ancient Worlds · Ground View · Claims vs Checks</text></g>
+</svg>
